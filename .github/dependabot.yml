@@ -1,0 +1,33 @@
+# Dependency updates, proposed as pull requests every Monday morning.
+# Their titles carry a type prefix (CLAUDE.md, "Type prefix"): build(deps) or ci(deps).
+# The CI checks them like any other pull request; merging stays manual.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "07:00"
+      timezone: Europe/Paris
+    commit-message:
+      prefix: build
+      include: scope
+    groups:
+      # One pull request for all minor and patch versions; one per major version.
+      minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "07:00"
+      timezone: Europe/Paris
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      actions:
+        patterns: ["*"]
