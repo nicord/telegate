@@ -1,0 +1,24 @@
+{
+  "name": "telegate",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.4",
+    "@vitest/coverage-istanbul": "^4.1.12",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.167.0"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.4.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "license": "MIT"
+}

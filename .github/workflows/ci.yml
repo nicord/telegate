@@ -1,0 +1,26 @@
+# Checks every push to main and every pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # The tests, with coverage: under the thresholds of vitest.config.js, the CI fails.
+      - run: npm run coverage
+      # Checks that the Worker bundles. Deploys nothing and needs no Cloudflare credentials.
+      - run: npx wrangler deploy --dry-run
