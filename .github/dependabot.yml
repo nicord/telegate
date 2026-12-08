@@ -1,5 +1,5 @@
 # Dependency updates, proposed as pull requests every Monday morning.
-# Their titles carry a type prefix (CLAUDE.md, "Type prefix"): build(deps) or ci(deps).
+# Their titles carry a type prefix (AGENTS.md, "Type prefix"): build(deps) or ci(deps).
 # The CI checks them like any other pull request; merging stays manual.
 version: 2
 updates:

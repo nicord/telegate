@@ -576,7 +576,8 @@ at the same time.
 | `wrangler.jsonc` | Configuration: name, KV binding, rate limit. Holds nothing specific to a deployment |
 | `.github/` | CI workflow and Dependabot configuration |
 | `package.json` | `dev`, `deploy`, `test` and `coverage` scripts, dependencies |
-| `CLAUDE.md` | Guidance for coding agents working in this repository: architecture, tests, project rules |
+| `AGENTS.md` | Guidance for coding agents working in this repository: architecture, tests, project rules |
+| `CLAUDE.md` | Imports `AGENTS.md`, for the agent that reads this file name instead |
 | `LICENSE` | MIT license |
 
 ## License
