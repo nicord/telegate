@@ -14,7 +14,11 @@ updates:
       prefix: build
       include: scope
     groups:
-      # One pull request for all minor and patch versions; one per major version.
+      # Vitest and its coverage provider pin each other to the same version:
+      # they move together, major versions included.
+      vitest:
+        patterns: ["vitest", "@vitest/*"]
+      # One pull request for all other minor and patch versions; one per major version.
       minor-and-patch:
         update-types: [minor, patch]
 
