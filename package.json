@@ -10,13 +10,13 @@
     "coverage": "vitest run --coverage"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.10.4",
+    "@cloudflare/vitest-plugin": "^1.11.3",
     "@vitest/coverage-istanbul": "^5.1.2",
     "vitest": "^5.1.2",
-    "wrangler": "^4.167.0"
+    "wrangler": "^4.173.1"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "^1.4.0",
+    "@cloudflare/workers-oauth-provider": "^1.4.2",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^4.6.7"
   },
